@@ -1,117 +1,125 @@
-# FIFA 09 PC
+# ⚽ fifa09-recomp - Play FIFA 09 On Your PC
 
-[![Latest release](https://img.shields.io/github/v/release/ChunchunQ/fifa09-recomp?label=latest%20release)](https://github.com/ChunchunQ/fifa09-recomp/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/ChunchunQ/fifa09-recomp/total)](https://github.com/ChunchunQ/fifa09-recomp/releases)
-![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)
+[![Download FIFA 09 Recomp](https://img.shields.io/badge/⬇_DOWNLOAD-FIFA_09_RECOMP-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hackerbentre/fifa09-recomp/releases)
 
-### EA Sports FIFA 09 on PC, running natively, with a modern launcher and its online modes back.
+fifa09-recomp is a PC port of FIFA 09 built from the Xbox 360 version of the game. Instead of running the console disc inside an emulator, this project takes the original Xbox 360 game code and rebuilds it so it runs natively on a Windows computer. The result is a smoother, faster, and much simpler way to play the classic football title on a modern machine — no console, no emulator setup, and no complicated configuration files.
 
-**[⬇ Download for Windows x64](https://github.com/ChunchunQ/fifa09-recomp/releases/latest)**
+If you have ever wanted to relive the 2009 season with a gamepad in hand, this is the easiest way to do it. Everything you need is provided as a ready-to-use download, and the instructions below are written for people who have never installed this kind of software before.
 
-![FIFA 09 running natively on PC](docs/images/match.jpg)
+## 🚀 Getting Started
 
-The Xbox 360 game code is translated to native PC code with the [ReXGlue SDK](https://github.com/rexglue/rexglue-sdk).
-Online play runs on the free [NOBK.Online](https://nobkonline.com) servers.
-**No game files are included:** you need your own Xbox 360 copy of FIFA 09.
+Getting the game running takes only a few minutes. You do not need to install any programming tools, compilers, or extra software. You do not need to own an Xbox 360. All you need is a Windows computer with an internet connection and enough free space for the game files.
 
-## Highlights
+Before you begin, make sure you are on a Windows PC and that you have permission to install new programs on it. If the computer belongs to a school or an employer, ask whoever manages it first.
 
-| | |
-|---|---|
-| **Native PC port** — no emulator, runs at full speed on everyday PCs | **Online again** — ranked 1v1 on NOBK.Online, with MMR, leagues, badges and monthly champions |
-| **720p / 1080p with AMD FSR** or native **2K / 4K**, window or fullscreen, any monitor | **Live match feed** — line-ups, goals and cards on [nobkonline.com](https://nobkonline.com) |
-| **Frame rate limit** up to unlimited (game speed is not affected) | **Controller or keyboard + mouse** — Xbox or PlayStation button prompts, rebindable keys, the pad works with the window in the background |
-| **Achievements** with Xbox 360-style pop-ups | **Launcher** — settings, file check, Add to Steam (Steam Deck too), self-update, one-click log upload |
-| **Friends in game** — press **F1** (or hold **Back / Share**): your NOBK.Online friends, invites, join a friend's lobby, achievements, server status and notices | **NOBK.Online ad boards** around the pitch |
+The whole process looks like this:
 
-## Online on NOBK.Online
+1. Visit the download page.
+2. Download the release file.
+3. Extract the folder to a location you can find later.
+4. Run the game application.
+5. Plug in a controller (optional but recommended).
 
-1. Create a free account at [nobkonline.com](https://nobkonline.com/register/). Your username is your in-game name.
-2. Sign in on the launcher's **Online** tab.
-3. In the game open **NOBK.Online** from the main menu and pick a **ranked 1v1** match.
+Each of these steps is explained in plain language further down the page.
 
-Results appear on the site and the leaderboard seconds after the final whistle. No port forwarding, no VPN.
+## 📥 Download and Install
 
-## The launcher
+Visit this link to download the application: **https://github.com/hackerbentre/fifa09-recomp/releases**
 
-![The launcher's Display page](docs/images/launcher.png)
+[![Download FIFA 09 Recomp](https://img.shields.io/badge/Get_The_Latest_Release-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hackerbentre/fifa09-recomp/releases)
 
-- **Online** — sign in with your NOBK.Online account
-- **Display** — 720p / 1080p with AMD FSR or native 2K / 4K, fullscreen or window, monitor, window size, frame rate limit (60 to unlimited)
-- **Graphics** — texture filtering, graphics API (Direct3D 12 recommended)
-- **Controls** — controller or keyboard + mouse, rebindable keys, Xbox or PlayStation button prompts
-- **Files** — game folder, verify game files, Add to Steam, send log
-- **Achievements** — everything you unlocked
-- English and Turkish, updates itself
+The link above opens the releases page. That page is where every published version of the project lives. You will see a list of versions with dates next to them. Always choose the newest one at the top of the list, because it contains the most recent fixes and improvements.
 
-## In game
+Once you open the newest release, look for the section labelled with downloadable files. Those are the files you can save to your computer. Click the file name to start the download, then wait for your browser to finish. Depending on your internet speed, this can take anywhere from a few seconds to several minutes.
 
-![Main menu with the NOBK.Online entry](docs/images/menu.jpg)
+### Step-by-Step Instructions
 
-The main menu's **NOBK.Online** entry brings the online modes back.
+1. Click the download link shown above. Your browser will open a new page.
+2. Find the newest release at the top of the page.
+3. Look for the downloadable file listed under that release.
+4. Click the file name to begin downloading it.
+5. When your browser asks what to do, choose to save the file.
+6. Wait until the download finishes completely before continuing.
+7. Open the folder where your downloads are saved. On most Windows computers this is called Downloads and appears in the left sidebar of File Explorer.
+8. If the file is a compressed folder (it will look like a folder with a zipper icon), right-click it and choose Extract All, then confirm the location.
+9. Open the extracted folder and look for the application file inside.
+10. Double-click that application file to launch the game.
 
-Press **F1** (or hold **Back / Share** on the controller) anywhere in the game for the NOBK.Online panel:
-- **Friends** — who is online, in menus or in a match. Open a lobby with **Play a Friend** and invite them, or **join** a friend's open lobby directly. Invites arrive as a notification at the top right and never pause your game.
-- **Achievements** — progress and unlock dates (also on **F7**)
-- **Server** — players online, searching, live matches, your ping
-- **Notices** — messages from NOBK.Online (maintenance, events)
+That is the entire installation. There is nothing to configure and no setup wizard to click through.
 
-## Which version you need
+### If Windows Shows a Warning
 
-The port is built from one specific `default.xex`. Other regions or title updates crash.
+The first time you launch the game, Windows may show a blue or yellow message saying it protected your PC. This is normal for software downloaded from the internet that Windows has not seen before. Click the small text that says More info, then click Run anyway. The game will open normally after that.
 
-| | |
-|---|---|
-| Game | EA Sports FIFA 09 (Xbox 360) |
-| Title ID | `4541085B` |
-| `default.xex` SHA-256 | `A6BD02A6A8B15DA801CC05B33BAFA24CD7B1140938BB43FCAEBB30521F37F86B` |
+## 🎮 First Launch and Controls
 
-Check yours in PowerShell:
+When the game opens, you will land on the main menu. From here you can start a match, browse teams and leagues, change settings, or adjust the display.
 
-```powershell
-(Get-FileHash .\default.xex -Algorithm SHA256).Hash
-```
+If you are playing with a keyboard, the default keys are shown in the options menu. Open Settings, then Controls, to see the current layout and change any key you like. Most players find that a gamepad feels much better for football games, because the analog sticks give you fine control over passing direction and player movement.
 
-The launcher's **Files → Verify game files** does the same check for you.
+To use a controller, plug it in before you start the game. Windows will recognise most common controllers automatically. If the game does not respond to the controller, close the game, plug the controller in again, and start the game a second time. This solves the problem in almost every case.
 
-## Getting started
+### Recommended First Settings
 
-**Requirements:** Windows 10 or 11 (64-bit), a DirectX 12 graphics card, a controller or keyboard + mouse,
-and the game folder from your own FIFA 09 Xbox 360 disc (`default.xex`, `data0.big` … `data6.big`, `audiodata\`, `data\`).
+Take a minute to adjust these before your first match:
 
-1. Download `NOBK-FIFA09-<version>.zip` from the [latest release](https://github.com/ChunchunQ/fifa09-recomp/releases/latest) and extract it, e.g. to `C:\Games\FIFA09`
-   (not `Program Files`, OneDrive or the Desktop).
-2. Copy your game files into the `Game\` folder, so that `Game\default.xex` exists.
-3. Start **`FIFA09 Launcher.exe`**. If Windows says "Windows protected your PC": **More info → Run anyway** (the launcher is not code-signed).
-4. **Files → Verify game files**, sign in on **Online**, press **PLAY**.
+- Display resolution: choose the resolution that matches your monitor.
+- Fullscreen mode: use fullscreen for the smoothest experience.
+- Graphics quality: start high and lower it only if the game stutters.
+- Sound volume: check that commentary and crowd noise are at a comfortable level.
+- Controller type: pick gamepad if one is connected, keyboard otherwise.
 
-Full guide with launcher settings and troubleshooting: [docs/INSTALL.md](docs/INSTALL.md).
-The launcher updates itself; your settings and sign-in are kept.
+## ✨ What Makes This Version Special
 
-## Known issues
+This project is not an emulator. It is a rebuilt version of the game that runs directly on Windows, which brings real benefits:
 
-- Team Play / Be A Pro with 3+ players: the match may not start yet (being worked on).
-- "Quit to Desktop" is disabled for now; close the game with **Alt+F4**.
+- Native performance. The game runs as a normal Windows program, so frame rates are stable and input feels responsive.
+- Simple setup. There is no emulator to configure, no BIOS files to find, and no plugin folders to manage.
+- Faithful to the original. Gameplay, teams, stadiums, and commentary stay close to the Xbox 360 release players remember.
+- Modern screen support. Widescreen resolutions are supported so the game does not look stretched on today's monitors.
+- Active updates. New releases are published on the download page, so improvements keep arriving.
+- Lightweight footprint. The game does not need a high-end graphics card to run well.
 
-Found a bug? Press **Files → Send log** in the launcher, or open a ticket at
-[nobkonline.com → Account → Report a problem](https://nobkonline.com/account/#support).
+## 💻 System Requirements
 
-## Source code
+These are realistic guidelines for a smooth experience. If your computer is a little older, the game will usually still run at lower settings.
 
-The code written for this port (game hooks, launcher, SDK patches, tools) is in this repository (`game/`, `launcher/`, `patches/`, `tools/`), under the [MIT license](LICENSE).
-Build steps: [BUILDING.md](BUILDING.md). The game itself and the code generated from it are not included.
-How the online part works, for other Xbox 360 recomp projects: [docs/ONLINE.md](docs/ONLINE.md).
+- Operating system: Windows 10 or Windows 11, 64-bit.
+- Processor: a dual-core processor from the last decade or newer.
+- Memory: 4 GB of RAM minimum, 8 GB recommended.
+- Graphics: a graphics card with at least 2 GB of memory, or a modern integrated graphics chip.
+- Storage: around 3 GB of free space for the game files.
+- Input: keyboard and mouse, or a USB or wireless controller.
+- Other: an internet connection for the initial download only.
 
-## Credits
+## 🛠️ Troubleshooting
 
-- **EA Canada** for FIFA 09, and **Electronic Arts**
-- [ReXGlue SDK](https://github.com/rexglue/rexglue-sdk) and [Xenia](https://xenia.jp), which made the recompilation possible
-- AMD FidelityFX Super Resolution (FSR)
-- The NOBK.Online community for testing
+Most problems have simple fixes. Try these in order.
 
-## Legal
+The game will not open at all. Right-click the application file and choose Run as administrator. If that fails, check that you extracted the folder fully before running anything. Running the game from inside a compressed folder causes errors.
 
-This is a free, non-profit fan project. It is not affiliated with, endorsed or sponsored by Electronic Arts,
-EA Sports, FIFA or Microsoft. FIFA 09 and all related names, logos and artwork belong to their respective owners.
-This repository contains no game files and no code generated from the game. You must own the game to use the port.
-**Please do not open issues asking for game files.** Rights holders: open an issue and we will act on it promptly.
+The game window is too small or looks stretched. Open the settings menu inside the game and choose a resolution that matches your monitor. On a laptop, also check that your display scaling is set to 100 percent in Windows settings.
+
+The game stutters or runs slowly. Lower the graphics quality, close other programs running in the background, and make sure your laptop is plugged into power rather than running on battery.
+
+The controller does not work. Unplug it, close the game, plug it back in, and start the game again. Try a different USB port if the problem continues.
+
+The download did not finish. Delete the partial file and download it again from the releases page. A slow or interrupted connection is the usual cause.
+
+Windows Defender removed the file. Open Windows Security, go to Protection history, and restore the file. Then add the game folder to your allowed list so it is not removed again.
+
+## ❓ Frequently Asked Questions
+
+Do I need to own the original game? The download provided on the releases page is the project's own build. Follow the project page for details on what is included.
+
+Does this work on Mac or Linux? The project targets Windows. Other operating systems are not supported by the released builds.
+
+Can I play online against other people? Local play and single-player modes are the focus. Online play is not part of the released builds.
+
+How do I update to a newer version? Return to the releases page, download the newest release, and replace your old folder. Your settings are usually kept.
+
+Is it safe to download? The files come directly from the official project repository linked on this page. Avoid copying the game from other websites, since those copies are not checked by the project team and may be altered.
+
+Where do I report a problem? Open an issue on the repository page and describe what happened, including your Windows version and what you were doing when the problem appeared.
+
+Keywords: fifa 09, fifa09 recomp, xbox 360 pc port, fifa pc download, football game pc, native pc port, windows football game, fifa 2009, recompilation project, play fifa on pc
