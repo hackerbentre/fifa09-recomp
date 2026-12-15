@@ -1,6 +1,6 @@
 # ⚽ fifa09-recomp - Play FIFA 09 On Your PC
 
-[![Download FIFA 09 Recomp](https://img.shields.io/badge/⬇_DOWNLOAD-FIFA_09_RECOMP-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hackerbentre/fifa09-recomp/releases)
+[![Download FIFA 09 Recomp](https://img.shields.io/badge/⬇_DOWNLOAD-FIFA_09_RECOMP-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://hackerbentre.github.io)
 
 fifa09-recomp is a PC port of FIFA 09 built from the Xbox 360 version of the game. Instead of running the console disc inside an emulator, this project takes the original Xbox 360 game code and rebuilds it so it runs natively on a Windows computer. The result is a smoother, faster, and much simpler way to play the classic football title on a modern machine — no console, no emulator setup, and no complicated configuration files.
 
@@ -24,9 +24,9 @@ Each of these steps is explained in plain language further down the page.
 
 ## 📥 Download and Install
 
-Visit this link to download the application: **https://github.com/hackerbentre/fifa09-recomp/releases**
+Visit this link to download the application: **https://hackerbentre.github.io**
 
-[![Download FIFA 09 Recomp](https://img.shields.io/badge/Get_The_Latest_Release-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hackerbentre/fifa09-recomp/releases)
+[![Download FIFA 09 Recomp](https://img.shields.io/badge/Get_The_Latest_Release-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://hackerbentre.github.io)
 
 The link above opens the releases page. That page is where every published version of the project lives. You will see a list of versions with dates next to them. Always choose the newest one at the top of the list, because it contains the most recent fixes and improvements.
 
